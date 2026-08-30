@@ -1,3 +1,5 @@
+
+
 # Obsidian Sync Memos
 
 这是一个用于将 [Memos](https://github.com/usememos/memos) 同步到 Obsidian 的插件。
@@ -108,7 +110,7 @@ MIT License
 
 - 作者：DevQiaoYu
 - 版本：1.0.4
-- 最低 Obsidian 版本要求：1.0.3
+- 最低 Obsidian 版本要求：1.0.4
 
 ## 技术支持
 
